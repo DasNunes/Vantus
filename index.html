@@ -6,6 +6,7 @@
     <title>Vantus | Produtos Sustentáveis</title>
     <link rel="stylesheet" href="css/estilizacao.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+            <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
 </head>
 <body>
     <header class="cabecalho">
@@ -109,6 +110,25 @@
                         <p>Aço proveniente de reciclagem, economizando energia na mineração e fundição comparado ao minério de ferro.</p>
                     </article>
                 </div>
+
+                <!-- MODELO 3D INTEGRADO -->
+                <div class="secao-modelo">
+                    <h3>Visualize nosso impacto em 3D</h3>
+                    <p>Explore o modelo 3D de um pneu reciclado e veja como a tecnologia da Vantus transforma resíduos em valor.</p>
+                    <model-viewer
+                        alt="Modelo 3D de um pneu reciclado"
+                        src="imagens/Hitem3d-1781382233340.glb"
+                        poster="imagens/poster-modelo.png"
+                        ar
+                        ar-modes="webxr scene-viewer quick-look"
+                        environment-image="neutral"
+                        shadow-intensity="1"
+                        camera-controls
+                        touch-action="pan-y"
+                        auto-rotate
+                    ></model-viewer>
+                </div>
+
                 <table class="tabela-sustentabilidade">
                     <thead>
                         <tr>
